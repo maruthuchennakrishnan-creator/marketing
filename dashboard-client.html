@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Portal - Digitak Marketing Analytics</title>
+    <meta name="description" content="View your live active campaigns, paid ad returns, organic traffic charts, and technical tasks list.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom Style CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Minimal sticky portal header -->
+    <header class="header-area sticky">
+        <div class="container-fluid px-4">
+            <div class="d-flex align-items-center justify-content-between">
+                <!-- Brand Logo -->
+                <a href="index.html" class="brand-logo" id="header-logo">
+                      <img src="stackly.webp" style="width: 100px; height: 55px;" ><span>.</span> <span style="font-size: 14px; font-weight: 500; text-transform: uppercase; color: var(--secondary-color); letter-spacing: 1px;">Client Portal</span>
+                </a>
+
+                <!-- User profile / Logout -->
+                <div class="d-flex align-items-center gap-3">
+                    <span class="text-white d-none d-sm-inline" style="font-size: 14px;"><i class="fa-solid fa-user-circle text-secondary me-1"></i> Jane Doe (Vercel)</span>
+                    <a href="login.html" class="btn-premium-outline btn-sm" id="portal-logout-btn">
+                        <i class="fa-solid fa-sign-out-alt"></i> Sign Out
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       DASHBOARD WORKSPACE WRAPPER
+       ========================================================================== -->
+    <div class="dashboard-wrapper">
+        <!-- Sidebar Navigation -->
+        <aside class="dashboard-sidebar" id="db-sidebar">
+            <ul class="dashboard-menu">
+                <li class="active"><a href="#" id="menu-metrics"><i class="fa-solid fa-chart-pie"></i> Campaign Metrics</a></li>
+                <li><a href="#" id="menu-tasks"><i class="fa-solid fa-list-check"></i> Project Tasks</a></li>
+                <li><a href="#" id="menu-invoices"><i class="fa-solid fa-receipt"></i> Spends & Invoices</a></li>
+                <li><a href="#" id="menu-support"><i class="fa-solid fa-circle-question"></i> Support Center</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="dashboard-content">
+            <!-- Header narrative -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+                <div>
+                    <h1 class="dashboard-panel-title">Vercel Group Campaign</h1>
+                    <p class="dashboard-panel-sub text-muted m-0">Live marketing stats synced 5 seconds ago.</p>
+                </div>
+                <div class="btn-premium-outline btn-sm" style="pointer-events: none; border-color: var(--accent-color); color: var(--accent-color);">
+                    <span class="spinner-grow spinner-grow-sm me-1 text-info" role="status" aria-hidden="true"></span> Sync Active
+                </div>
+            </div>
+
+            <!-- Stats grid -->
+            <div class="row g-4 mb-5">
+                <div class="col-xl-3 col-sm-6">
+                    <div class="db-stat-card" id="db-card-spends">
+                        <div class="db-stat-info">
+                            <h4>Monthly Media Spend</h4>
+                            <h2>$8,240</h2>
+                            <span class="text-success" style="font-size: 13px;"><i class="fa-solid fa-arrow-up"></i> +12% budget shift</span>
+                        </div>
+                        <div class="db-stat-icon">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-sm-6">
+                    <div class="db-stat-card" id="db-card-traffic">
+                        <div class="db-stat-info">
+                            <h4>Organic Traffic</h4>
+                            <h2>18,420</h2>
+                            <span class="text-success" style="font-size: 13px;"><i class="fa-solid fa-arrow-up"></i> +24% keyword rank</span>
+                        </div>
+                        <div class="db-stat-icon" style="color: var(--accent-color); background: rgba(0,240,255,0.1);">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-sm-6">
+                    <div class="db-stat-card" id="db-card-leads">
+                        <div class="db-stat-info">
+                            <h4>Acquired Leads</h4>
+                            <h2>480</h2>
+                            <span class="text-success" style="font-size: 13px;"><i class="fa-solid fa-arrow-up"></i> +18% conversions</span>
+                        </div>
+                        <div class="db-stat-icon">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-sm-6">
+                    <div class="db-stat-card" id="db-card-yield">
+                        <div class="db-stat-info">
+                            <h4>Landing Page Yield</h4>
+                            <h2>4.8%</h2>
+                            <span class="text-info" style="font-size: 13px;"><i class="fa-solid fa-bolt"></i> +0.5% A/B winning path</span>
+                        </div>
+                        <div class="db-stat-icon" style="color: var(--accent-color); background: rgba(0,240,255,0.1);">
+                            <i class="fa-solid fa-gauge-high"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual reporting row -->
+            <div class="row g-4 mb-5">
+                <!-- Live Chart -->
+                <div class="col-lg-8">
+                    <div class="db-card" id="db-chart-panel">
+                        <div class="db-card-title">
+                            <h5 class="m-0 text-white">Monthly Organic Growth</h5>
+                            <span class="text-muted" style="font-size: 13px;">Index Performance</span>
+                        </div>
+                        <!-- Canvas for ChartJS -->
+                        <div style="height: 300px; position: relative;">
+                            <canvas id="organicTrafficChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Campaign progress lists -->
+                <div class="col-lg-4">
+                    <div class="db-card" id="db-progress-panel">
+                        <div class="db-card-title">
+                            <h5 class="m-0 text-white">Campaign Execution Status</h5>
+                        </div>
+                        
+                        <div class="campaign-progress-item">
+                            <div class="campaign-progress-info">
+                                <span>SEO Structural Schema Mappings</span>
+                                <span class="fw-bold">85%</span>
+                            </div>
+                            <div class="progress-bar-custom">
+                                <div class="progress-fill-custom" style="width: 85%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="campaign-progress-item">
+                            <div class="campaign-progress-info">
+                                <span>Meta Custom Ads Retargeting</span>
+                                <span class="fw-bold">60%</span>
+                            </div>
+                            <div class="progress-bar-custom">
+                                <div class="progress-fill-custom" style="width: 60%; background: var(--accent-grad);"></div>
+                            </div>
+                        </div>
+
+                        <div class="campaign-progress-item">
+                            <div class="campaign-progress-info">
+                                <span>Custom Headless Landing A/B Testing</span>
+                                <span class="fw-bold">35%</span>
+                            </div>
+                            <div class="progress-bar-custom">
+                                <div class="progress-fill-custom" style="width: 35%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Invoices table / Task actions -->
+            <div class="row">
+                <div class="col-12">
+                    <div class="db-card" id="db-invoices-panel">
+                        <div class="db-card-title">
+                            <h5 class="m-0 text-white">Pending Audits & Invoices</h5>
+                            <button class="btn-premium btn-sm" id="billing-statement-btn">Download Statement <i class="fa-solid fa-file-pdf"></i></button>
+                        </div>
+                        
+                        <div class="custom-table-wrapper">
+                            <table class="custom-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date Submitted</th>
+                                        <th>Billing Statement</th>
+                                        <th>Target Area</th>
+                                        <th>Spend Allocated</th>
+                                        <th>Outcome Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>June 01, 2026</td>
+                                        <td class="text-white fw-bold">INV-2026-089</td>
+                                        <td>PPC Ads Scale</td>
+                                        <td>$4,200.00</td>
+                                        <td><span class="badge-status active">Synchronized</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>May 15, 2026</td>
+                                        <td class="text-white fw-bold">INV-2026-081</td>
+                                        <td>SEO Tuning</td>
+                                        <td>$2,040.00</td>
+                                        <td><span class="badge-status active">Synchronized</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>April 30, 2026</td>
+                                        <td class="text-white fw-bold">INV-2026-074</td>
+                                        <td>Copywriting Narrative</td>
+                                        <td>$2,000.00</td>
+                                        <td><span class="badge-status active">Synchronized</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- ChartJS for rich aesthetic graphing -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Render custom dynamic chart -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const ctx = document.getElementById('organicTrafficChart');
+            if (!ctx) return;
+
+            // Custom Chart styling matching our neon theme
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+                    datasets: [
+                        {
+                            label: 'Organic Traffic Volume',
+                            data: [4200, 6800, 9400, 12500, 15800, 18420],
+                            borderColor: '#6c11ff',
+                            backgroundColor: 'rgba(108, 17, 255, 0.15)',
+                            fill: true,
+                            tension: 0.4,
+                            borderWidth: 3,
+                            pointBackgroundColor: '#ff5e14',
+                            pointBorderColor: '#fff',
+                            pointRadius: 5
+                        },
+                        {
+                            label: 'Paid Campaign Leads (x10)',
+                            data: [1500, 2200, 3100, 3900, 4300, 4800],
+                            borderColor: '#00f0ff',
+                            backgroundColor: 'transparent',
+                            fill: false,
+                            tension: 0.4,
+                            borderWidth: 2,
+                            pointBackgroundColor: '#00f0ff',
+                            pointBorderColor: '#fff',
+                            pointRadius: 4
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            labels: {
+                                color: '#9590b8',
+                                font: {
+                                    family: 'Plus Jakarta Sans',
+                                    size: 12
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            grid: {
+                                color: 'rgba(255, 255, 255, 0.05)'
+                            },
+                            ticks: {
+                                color: '#9590b8',
+                                font: {
+                                    family: 'Plus Jakarta Sans'
+                                }
+                            }
+                        },
+                        y: {
+                            grid: {
+                                color: 'rgba(255, 255, 255, 0.05)'
+                            },
+                            ticks: {
+                                color: '#9590b8',
+                                font: {
+                                    family: 'Plus Jakarta Sans'
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

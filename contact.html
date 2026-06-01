@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Our Growth Team - Stackly Digital Agency</title>
+    <meta name="description" content="Reach our marketing partners, schedule custom organic search audits, and consult on media spends setups.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom Style CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Glowing Cosmic Background Blobs -->
+    <div class="glow-blob glow-blob-cyan" style="top: -100px; left: -100px;"></div>
+    <div class="glow-blob" style="top: 800px; right: -100px;"></div>
+
+    <!-- ==========================================================================
+       STICKY GLASSMORPHIC HEADER
+       ========================================================================== -->
+    <header class="header-area">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <!-- Brand Logo -->
+                <a href="index.html" class="brand-logo" id="header-logo">
+                     <img src="stackly.webp" style="width: 100px; height: 55px;" ><span>.</span>
+                </a>
+
+                <!-- Nav links (Desktop) -->
+                <nav class="d-none d-lg-block">
+                    <ul class="nav-links">
+                        <li><a href="index.html" id="nav-home">Home</a></li>
+                        <li><a href="about.html" id="nav-about">About</a></li>
+                        <li><a href="services.html" id="nav-services">Services</a></li>
+                        <li><a href="portfolio.html" id="nav-portfolio">Portfolio</a></li>
+                        <li><a href="blog.html" id="nav-blog">Blog</a></li>
+                        <li class="active"><a href="contact.html" id="nav-contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Action CTAs -->
+                <div class="d-flex align-items-center gap-3">
+                    <a href="login.html" class="btn-premium-outline d-none d-sm-inline-flex" id="nav-portal-login">
+                        <i class="fa-solid fa-right-to-bracket"></i> Portal Login
+                    </a>
+                    <a href="signup.html" class="btn-premium" id="nav-signup">
+                        Get Started <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                    <!-- Mobile Hamburger Toggler -->
+                    <button class="mobile-nav-toggle d-lg-none" id="mobile-toggle-btn" aria-label="Toggle Navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Sidebar Drawer -->
+    <div class="mobile-sidebar" id="mobile-sidebar-drawer">
+        <ul class="nav-links">
+            <li><a href="index.html" id="mob-home">Home</a></li>
+            <li><a href="about.html" id="mob-about">About</a></li>
+            <li><a href="services.html" id="mob-services">Services</a></li>
+            <li><a href="portfolio.html" id="mob-portfolio">Portfolio</a></li>
+            <li><a href="blog.html" id="mob-blog">Blog</a></li>
+            <li class="active"><a href="contact.html" id="mob-contact">Contact</a></li>
+        </ul>
+        <div class="d-flex flex-column gap-3 mt-4">
+            <a href="login.html" class="btn-premium-outline text-center" id="mob-portal-login">
+                <i class="fa-solid fa-right-to-bracket"></i> Portal Login
+            </a>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       INNER HERO TITLE
+       ========================================================================== -->
+    <section class="contact-hero" style="padding-top: 150px !important;">
+        <div class="container text-center reveal-item">
+            <span class="section-tag">CONNECT WITH DIRECTORS</span>
+            <h1 class="hero-title" style="font-size: 52px; margin-bottom: 20px;">
+                Accelerate Your <span>Onboarding Process</span>
+            </h1>
+            <p class="text-muted mx-auto" style="max-width: 700px; font-size: 18px;">
+                Submit details regarding your organic index challenges or active paid ad spends levels. We reply with structured audit reports in 24 hours.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CONTACT INFRASTRUCTURE SYSTEM
+       ========================================================================== -->
+    <section class="py-5 my-3">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Left: Form -->
+                <div class="col-lg-7 reveal-item reveal-left">
+                    <div class="p-5 rounded-4" style="background: var(--bg-card); border: 1px solid var(--border-color); box-shadow: var(--shadow-glow);">
+                        <h3 class="mb-4 text-white">Share Your Marketing Target</h3>
+                        
+                        <!-- Success Alert Message (Hidden initially) -->
+                        <div class="alert alert-success d-none mb-4" id="contact-success-alert" style="background: rgba(0, 240, 255, 0.1); border-color: var(--accent-color); color: var(--text-white);" role="alert">
+                            <i class="fa-solid fa-circle-check me-2"></i> <strong>Audit Request Submitted!</strong> A Digitak marketing architect will email your custom audit report in 24 hours.
+                        </div>
+
+                        <form action="#" id="contact-agency-form">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group-custom">
+                                        <input type="text" placeholder=" " class="form-input-custom" required id="contact-name">
+                                        <label class="form-label-custom">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group-custom">
+                                        <input type="email" placeholder=" " class="form-input-custom" required id="contact-email">
+                                        <label class="form-label-custom">Work Email</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group-custom">
+                                <input type="text" placeholder=" " class="form-input-custom" id="contact-company">
+                                <label class="form-label-custom">Company Name</label>
+                            </div>
+
+                            <div class="form-group-custom">
+                                <select class="form-input-custom" required id="contact-target" style="appearance: none;">
+                                    <option value="" disabled selected style="background: var(--bg-dark);">Select Primary Focus Area...</option>
+                                    <option value="seo" style="background: var(--bg-dark);">Search Engine Optimization</option>
+                                    <option value="ppc" style="background: var(--bg-dark);">Paid Ad Scaling (ROAS)</option>
+                                    <option value="brand" style="background: var(--bg-dark);">Brand Narrative & Design</option>
+                                    <option value="other" style="background: var(--bg-dark);">Full Multi-Channel Setup</option>
+                                </select>
+                                <span class="position-absolute end-0 top-50 translate-middle-y pe-3 text-muted" style="pointer-events: none;"><i class="fa-solid fa-chevron-down"></i></span>
+                            </div>
+
+                            <div class="form-group-custom">
+                                <textarea class="form-input-custom" placeholder=" " rows="5" required id="contact-message" style="resize: none;"></textarea>
+                                <label class="form-label-custom">Brief campaign description & metrics target...</label>
+                            </div>
+
+                            <button type="submit" class="btn-premium w-100 justify-content-center" id="contact-submit-btn">
+                                Dispatch Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Right: Details panel -->
+                <div class="col-lg-5 reveal-item reveal-right">
+                    <div class="d-flex flex-column gap-4 h-100 justify-content-between">
+                        <!-- Addresses details -->
+                        <div class="p-4 rounded-4" style="background: var(--bg-card); border: 1px solid var(--border-color);">
+                            <h5 class="text-white mb-4"><i class="fa-solid fa-location-arrow text-secondary me-2"></i> Global HQ Offices</h5>
+                            <p class="text-white m-0 fw-semibold">Digitak Headquarters</p>
+                            <p class="text-muted mb-4" style="font-size: 14px;">100 Elite Plaza, Suite 400, New York, NY 10001</p>
+                            <hr class="border-secondary my-3" style="opacity: 0.15;">
+                            <p class="text-white m-0 fw-semibold">Digitak EU Partner Office</p>
+                            <p class="text-muted m-0" style="font-size: 14px;">45 Innovation Way, Sector C, Berlin 10115</p>
+                        </div>
+
+                        <!-- Rapid links -->
+                        <div class="p-4 rounded-4" style="background: var(--bg-card); border: 1px solid var(--border-color);">
+                            <h5 class="text-white mb-4"><i class="fa-solid fa-clock text-secondary me-2"></i> Operations Timing</h5>
+                            <p class="text-muted mb-2" style="font-size: 14px;">Monday to Friday: <strong>9:00 AM &mdash; 6:00 PM EST</strong></p>
+                            <p class="text-muted m-0" style="font-size: 14px;">Partner Technical Support: <strong>24 / 7 / 365</strong></p>
+                        </div>
+
+                        <!-- Premium visual maps widget -->
+                        <div class="p-4 rounded-4 flex-grow-1 d-flex flex-column justify-content-center align-items-center" style="background: linear-gradient(135deg, #120e2e 0%, #080617 100%); border: 1px solid var(--border-color); min-height: 200px;">
+                            <i class="fa-solid fa-earth-americas text-secondary mb-3" style="font-size: 40px; text-shadow: 0 0 15px rgba(255,94,20,0.6);"></i>
+                            <h5 class="text-white mb-2">Integrated Global Service</h5>
+                            <p class="text-muted text-center m-0" style="font-size: 13px; max-width: 250px;">
+                                Serving startups in North America, Europe, and Asia-Pacific regions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+    <footer class="footer-area">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6 footer-about" id="footer-widget-info">
+                    <a href="index.html" class="brand-logo mb-3 d-inline-block">  <img src="stackly.webp" style="width: 100px; height: 55px;" ><span>.</span></a>
+                    <p class="text-muted">
+                        An elite digital marketing agency designing high-yielding sales engines, search funnels, and viral brand models for global clients.
+                    </p>
+                    <ul class="social-links" id="footer-social-panel">
+                        <li><a href="404.html" aria-label="Follow us on Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="404.html" aria-label="Connect with us on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="404.html" aria-label="Like us on Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="404.html" aria-label="Follow us on Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 footer-widget" id="footer-widget-links">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Agency</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Our Insights</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 footer-widget" id="footer-widget-contact">
+                    <h3>Get In Touch</h3>
+                    <ul class="footer-links text-muted" style="list-style: none; padding: 0;">
+                        <li class="mb-3">
+                            <i class="fa-solid fa-location-dot me-2 text-secondary"></i> 
+                            100 Elite Plaza, Suite 400,<br>New York, NY 10001
+                        </li>
+                        <li class="mb-3">
+                            <i class="fa-solid fa-phone me-2 text-secondary"></i>
+                            +1 (800) 555-0199
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope me-2 text-secondary"></i>
+                            growth@digitak-marketing.com
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 footer-widget" id="footer-widget-news">
+                    <h3>Insights Newsletter</h3>
+                    <p class="text-muted mb-4">Receive monthly high-performance strategies direct to your inbox.</p>
+                    <form action="#" class="position-relative" id="footer-newsletter-form">
+                        <input type="email" placeholder="Your work email..." class="form-input-custom pe-5" required>
+                        <button type="submit" class="position-absolute end-0 top-50 translate-middle-y border-0 bg-transparent text-secondary pe-3" aria-label="Subscribe">
+                            <i class="fa-solid fa-paper-plane" style="font-size: 18px;"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom text-center text-muted" id="footer-copyright-bar">
+                <p class="m-0">&copy; 2026 Stackly Marketing Agency. Built with premium responsive designs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    
+    <!-- Custom contact interception script -->
+    <script>
+        const contactForm = document.getElementById("contact-agency-form");
+        const successAlert = document.getElementById("contact-success-alert");
+        const submitBtn = document.getElementById("contact-submit-btn");
+
+        if (contactForm && successAlert) {
+            contactForm.addEventListener("submit", (e) => {
+                e.preventDefault();
+                
+                // Show dynamic success dialog
+                successAlert.classList.remove("d-none");
+                
+                // Scroll top to see the dialog smoothly
+                successAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                
+                // Clear fields
+                document.getElementById("contact-name").value = "";
+                document.getElementById("contact-email").value = "";
+                if (document.getElementById("contact-company")) document.getElementById("contact-company").value = "";
+                document.getElementById("contact-target").value = "";
+                document.getElementById("contact-message").value = "";
+
+                // Disable button momentarily
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = 'Dispatched <i class="fa-solid fa-circle-check"></i>';
+                
+                setTimeout(() => {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = 'Dispatch Message <i class="fa-solid fa-paper-plane"></i>';
+                }, 4000);
+            });
+        }
+    </script>
+</body>
+</html>

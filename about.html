@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Stackly - Meet the Growth Specialists</title>
+    <meta name="description" content="Discover Stackly's core philosophy, our obsession with marketing yields, and the specialist team designing your agency assets.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom Style CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Glowing Cosmic Background Blobs -->
+    <div class="glow-blob glow-blob-cyan" style="top: -100px; left: -100px;"></div>
+    <div class="glow-blob" style="top: 800px; right: -100px;"></div>
+
+    <!-- ==========================================================================
+       STICKY GLASSMORPHIC HEADER
+       ========================================================================== -->
+    <header class="header-area">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <!-- Brand Logo -->
+                <a href="index.html" class="brand-logo" id="header-logo">
+                    <img src="stackly.webp" style="width: 100px; height: 55px;" ><span>.</span>
+                </a>
+
+                <!-- Nav links (Desktop) -->
+                <nav class="d-none d-lg-block">
+                    <ul class="nav-links">
+                        <li><a href="index.html" id="nav-home">Home</a></li>
+                        <li class="active"><a href="about.html" id="nav-about">About</a></li>
+                        <li><a href="services.html" id="nav-services">Services</a></li>
+                        <li><a href="portfolio.html" id="nav-portfolio">Portfolio</a></li>
+                        <li><a href="blog.html" id="nav-blog">Blog</a></li>
+                        <li><a href="contact.html" id="nav-contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Action CTAs -->
+                <div class="d-flex align-items-center gap-3">
+                    <a href="login.html" class="btn-premium-outline d-none d-sm-inline-flex" id="nav-portal-login">
+                        <i class="fa-solid fa-right-to-bracket"></i> Portal Login
+                    </a>
+                    <a href="signup.html" class="btn-premium" id="nav-signup">
+                        Get Started <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                    <!-- Mobile Hamburger Toggler -->
+                    <button class="mobile-nav-toggle d-lg-none" id="mobile-toggle-btn" aria-label="Toggle Navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Sidebar Drawer -->
+    <div class="mobile-sidebar" id="mobile-sidebar-drawer">
+        <ul class="nav-links">
+            <li><a href="index.html" id="mob-home">Home</a></li>
+            <li class="active"><a href="about.html" id="mob-about">About</a></li>
+            <li><a href="services.html" id="mob-services">Services</a></li>
+            <li><a href="portfolio.html" id="mob-portfolio">Portfolio</a></li>
+            <li><a href="blog.html" id="mob-blog">Blog</a></li>
+            <li><a href="contact.html" id="mob-contact">Contact</a></li>
+        </ul>
+        <div class="d-flex flex-column gap-3 mt-4">
+            <a href="login.html" class="btn-premium-outline text-center" id="mob-portal-login">
+                <i class="fa-solid fa-right-to-bracket"></i> Portal Login
+            </a>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       INNER HERO TITLE
+       ========================================================================== -->
+    <section class="py-5 about-hero" style="padding-top: 150px !important;">
+        <div class="container text-center reveal-item">
+            <span class="section-tag">OUR ORIGIN & PURPOSE</span>
+            <h1 class="hero-title" style="font-size: 52px; margin-bottom: 20px;">
+                Designing the Future of <span>Digital Capture</span>
+            </h1>
+            <p class="text-muted mx-auto" style="max-width: 700px; font-size: 18px;">
+                We are a squad of data scientists, design thinkers, and algorithmic marketers united by a single vision: transforming corporate digital presence from an expense to an asset.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       AGENCY NARRATIVE & OVERVIEW
+       ========================================================================== -->
+    <section class="py-5 my-3">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal-item reveal-left">
+                    <h2 class="mb-4">Obsessed With Metrics, <span>Driven by ROI.</span></h2>
+                    <p class="text-muted mb-4">
+                        Founded in 2016, Digitak emerged to combat the lack of transparent, performance-focused marketing agencies. Traditional agencies charge massive retainers while delivering vanity metrics like impressions and likes. 
+                    </p>
+                    <p class="text-muted mb-5">
+                        We did the opposite. We built customizable client portals, engineered automated reporting workflows, and created conversion bidding rules that prioritize high-performance customer acquisitions. Today, we manage over $12M in annual media assets across three global continents.
+                    </p>
+                    <a href="services.html" class="btn-premium">Our Marketing Plans</a>
+                </div>
+                
+                <div class="col-lg-6 reveal-item reveal-right">
+                    <div class="p-5 rounded-4 position-relative" style="background: var(--bg-card); border: 1px solid var(--border-color); box-shadow: var(--shadow-glow);">
+                        <h4 class="text-white mb-4">Our Agency Playbook</h4>
+                        <ul class="list-unstyled text-muted">
+                            <li class="mb-4 d-flex align-items-start gap-3">
+                                <i class="fa-solid fa-square-check text-secondary" style="font-size: 20px; mt: 3px;"></i>
+                                <div>
+                                    <h6 class="text-white m-0">Zero Guesswork Execution</h6>
+                                    <p class="m-0" style="font-size: 14px;">Every content block, ad creative, and keyword strategy is backed by data.</p>
+                                </div>
+                            </li>
+                            <li class="mb-4 d-flex align-items-start gap-3">
+                                <i class="fa-solid fa-square-check text-secondary" style="font-size: 20px; mt: 3px;"></i>
+                                <div>
+                                    <h6 class="text-white m-0">Dynamic Role Dashboards</h6>
+                                    <p class="m-0" style="font-size: 14px;">Access active tracking numbers and lead statuses dynamically at any hour.</p>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start gap-3">
+                                <i class="fa-solid fa-square-check text-secondary" style="font-size: 20px; mt: 3px;"></i>
+                                <div>
+                                    <h6 class="text-white m-0">Hyper-Performance Tuning</h6>
+                                    <p class="m-0" style="font-size: 14px;">Rapid page builds and optimized structural code ensuring high organic rankings.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CORE VALUES (Interactive Cards)
+       ========================================================================== -->
+    <section class="py-5 my-5">
+        <div class="container">
+            <div class="text-center reveal-item">
+                <span class="section-tag">AGENCY PRINCIPLES</span>
+                <h2 class="section-title">The Foundation of Our <span>Daily Focus</span></h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Value 1 -->
+                <div class="col-md-3 col-sm-6 reveal-item reveal-scale">
+                    <div class="service-card text-center" id="value-card-transparency">
+                        <div class="service-icon mx-auto" style="width: 50px; height: 50px; font-size: 20px; color: var(--accent-color); background: rgba(0,240,255,0.1); border-color: rgba(0,240,255,0.2);">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <h4 class="text-white mt-4" style="font-size: 18px;">Total Transparency</h4>
+                        <p class="text-muted m-0" style="font-size: 14px;">We share live charts, granular spends, and lead outcomes without sugarcoating outcomes.</p>
+                    </div>
+                </div>
+                <!-- Value 2 -->
+                <div class="col-md-3 col-sm-6 reveal-item reveal-scale" style="animation-delay: 0.1s;">
+                    <div class="service-card text-center" id="value-card-innovation">
+                        <div class="service-icon mx-auto" style="width: 50px; height: 50px; font-size: 20px;">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h4 class="text-white mt-4" style="font-size: 18px;">Continuous Innovation</h4>
+                        <p class="text-muted m-0" style="font-size: 14px;">Deploying custom programmatic bidding structures that outperform standard rules.</p>
+                    </div>
+                </div>
+                <!-- Value 3 -->
+                <div class="col-md-3 col-sm-6 reveal-item reveal-scale" style="animation-delay: 0.2s;">
+                    <div class="service-card text-center" id="value-card-yield">
+                        <div class="service-icon mx-auto" style="width: 50px; height: 50px; font-size: 20px; color: var(--secondary-color); background: rgba(255,94,20,0.1); border-color: rgba(255,94,20,0.2);">
+                            <i class="fa-solid fa-arrow-trend-up"></i>
+                        </div>
+                        <h4 class="text-white mt-4" style="font-size: 18px;">Yield-First Focus</h4>
+                        <p class="text-muted m-0" style="font-size: 14px;">We define vanity numbers as noise. Our agency is solely indexed to ROI and conversion counts.</p>
+                    </div>
+                </div>
+                <!-- Value 4 -->
+                <div class="col-md-3 col-sm-6 reveal-item reveal-scale" style="animation-delay: 0.3s;">
+                    <div class="service-card text-center" id="value-card-speed">
+                        <div class="service-icon mx-auto" style="width: 50px; height: 50px; font-size: 20px; color: var(--accent-color); background: rgba(0,240,255,0.1); border-color: rgba(0,240,255,0.2);">
+                            <i class="fa-solid fa-gauge-high"></i>
+                        </div>
+                        <h4 class="text-white mt-4" style="font-size: 18px;">Rapid Execution</h4>
+                        <p class="text-muted m-0" style="font-size: 14px;">We spin up active sales processes, designs, and content flows in days, not months.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       EXECUTIVE TEAM SHOWCASE
+       ========================================================================== -->
+    <section class="py-5 my-5">
+        <div class="container">
+            <div class="text-center reveal-item">
+                <span class="section-tag">THE SPECIALISTS</span>
+                <h2 class="section-title">Meet the Founders of <span>Digitak Growth</span></h2>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Team 1 -->
+                <div class="col-lg-4 col-md-6 reveal-item reveal-left">
+                    <div class="service-card text-center position-relative p-5" id="team-card-alex">
+                        <div class="mx-auto mb-4 rounded-circle d-flex align-items-center justify-content-center text-white font-heading" style="width: 120px; height: 120px; background: var(--primary-grad); font-size: 40px; font-weight: 700; box-shadow: 0 10px 25px rgba(108,17,255,0.4);">
+                            AS
+                        </div>
+                        <h4 class="text-white mb-1">Alex Sterling</h4>
+                        <p class="text-secondary fw-bold mb-3">CEO & Managing Director</p>
+                        <p class="text-muted mb-4" style="font-size: 14px;">
+                            Former Principal Analyst at Google. Alex directs marketing blueprints and client alignments.
+                        </p>
+                        <ul class="social-links justify-content-center" id="team-alex-socials">
+                            <li><a href="404.html" aria-label="Alex's Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+                            <li><a href="404.html" aria-label="Alex's LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Team 2 -->
+                <div class="col-lg-4 col-md-6 reveal-item reveal-scale">
+                    <div class="service-card text-center position-relative p-5" id="team-card-elena">
+                        <div class="mx-auto mb-4 rounded-circle d-flex align-items-center justify-content-center text-white font-heading" style="width: 120px; height: 120px; background: var(--accent-grad); font-size: 40px; font-weight: 700; box-shadow: 0 10px 25px rgba(0,240,255,0.3);">
+                            EV
+                        </div>
+                        <h4 class="text-white mb-1">Elena Vance</h4>
+                        <p class="text-secondary fw-bold mb-3">Director of Ad Engineering</p>
+                        <p class="text-muted mb-4" style="font-size: 14px;">
+                            Elena leads paid execution funnels and manages our programmatic algorithms for top yields.
+                        </p>
+                        <ul class="social-links justify-content-center" id="team-elena-socials">
+                            <li><a href="404.html" aria-label="Elena's Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+                            <li><a href="404.html" aria-label="Elena's LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Team 3 -->
+                <div class="col-lg-4 col-md-6 reveal-item reveal-right">
+                    <div class="service-card text-center position-relative p-5" id="team-card-liam">
+                        <div class="mx-auto mb-4 rounded-circle d-flex align-items-center justify-content-center text-white font-heading" style="width: 120px; height: 120px; background: var(--primary-grad); font-size: 40px; font-weight: 700; box-shadow: 0 10px 25px rgba(255,94,20,0.3);">
+                            LN
+                        </div>
+                        <h4 class="text-white mb-1">Liam Novak</h4>
+                        <p class="text-secondary fw-bold mb-3">Head of SEO & Custom Web</p>
+                        <p class="text-muted mb-4" style="font-size: 14px;">
+                            Liam handles structural indexing, page performance algorithms, and technical organic positioning.
+                        </p>
+                        <ul class="social-links justify-content-center" id="team-liam-socials">
+                            <li><a href="404.html" aria-label="Liam's Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+                            <li><a href="404.html" aria-label="Liam's LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+    <footer class="footer-area">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6 footer-about" id="footer-widget-info">
+                    <a href="index.html" class="brand-logo mb-3 d-inline-block">  <img src="stackly.webp" style="width: 100px; height: 55px;" ><span>.</span></a>
+                    <p class="text-muted">
+                        An elite digital marketing agency designing high-yielding sales engines, search funnels, and viral brand models for global clients.
+                    </p>
+                    <ul class="social-links" id="footer-social-panel">
+                        <li><a href="404.html" aria-label="Follow us on Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="404.html" aria-label="Connect with us on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="404.html" aria-label="Like us on Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="404.html" aria-label="Follow us on Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 footer-widget" id="footer-widget-links">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Agency</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Our Insights</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 footer-widget" id="footer-widget-contact">
+                    <h3>Get In Touch</h3>
+                    <ul class="footer-links text-muted" style="list-style: none; padding: 0;">
+                        <li class="mb-3">
+                            <i class="fa-solid fa-location-dot me-2 text-secondary"></i> 
+                            100 Elite Plaza, Suite 400,<br>New York, NY 10001
+                        </li>
+                        <li class="mb-3">
+                            <i class="fa-solid fa-phone me-2 text-secondary"></i>
+                            +1 (800) 555-0199
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope me-2 text-secondary"></i>
+                            growth@digitak-marketing.com
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 footer-widget" id="footer-widget-news">
+                    <h3>Insights Newsletter</h3>
+                    <p class="text-muted mb-4">Receive monthly high-performance strategies direct to your inbox.</p>
+                    <form action="#" class="position-relative" id="footer-newsletter-form">
+                        <input type="email" placeholder="Your work email..." class="form-input-custom pe-5" required>
+                        <button type="submit" class="position-absolute end-0 top-50 translate-middle-y border-0 bg-transparent text-secondary pe-3" aria-label="Subscribe">
+                            <i class="fa-solid fa-paper-plane" style="font-size: 18px;"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom text-center text-muted" id="footer-copyright-bar">
+                <p class="m-0">&copy; 2026 Digitak Marketing Agency. Built with premium responsive designs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

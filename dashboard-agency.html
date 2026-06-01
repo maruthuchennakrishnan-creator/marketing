@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partner Portal - Digitak Affiliate Hub</title>
+    <meta name="description" content="View your active referred clients list, commission yields logs, referral links generators, and sales templates.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom Style CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Minimal sticky header for portals -->
+    <header class="header-area sticky">
+        <div class="container-fluid px-4">
+            <div class="d-flex align-items-center justify-content-between">
+                <!-- Brand Logo -->
+                <a href="index.html" class="brand-logo" id="header-logo">
+                      <img src="stackly.webp" style="width: 100px; height: 55px;" ><span>.</span> <span style="font-size: 14px; font-weight: 500; text-transform: uppercase; color: var(--secondary-color); letter-spacing: 1px;">Partner Hub</span>
+                </a>
+
+                <!-- User profile / Logout -->
+                <div class="d-flex align-items-center gap-3">
+                    <span class="text-white d-none d-sm-inline" style="font-size: 14px;"><i class="fa-solid fa-handshake text-secondary me-1"></i> Marcus Kroll (Partner)</span>
+                    <a href="login.html" class="btn-premium-outline btn-sm" id="portal-logout-btn">
+                        <i class="fa-solid fa-sign-out-alt"></i> Sign Out
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       DASHBOARD WORKSPACE WRAPPER
+       ========================================================================== -->
+    <div class="dashboard-wrapper">
+        <!-- Sidebar Navigation -->
+        <aside class="dashboard-sidebar" id="db-sidebar">
+            <ul class="dashboard-menu">
+                <li class="active"><a href="#" id="menu-referrals"><i class="fa-solid fa-handshake"></i> Partner Earnings</a></li>
+                <li><a href="#" id="menu-generator"><i class="fa-solid fa-link"></i> Referral Link</a></li>
+                <li><a href="#" id="menu-vault"><i class="fa-solid fa-folder-open"></i> Marketing Vault</a></li>
+                <li><a href="#" id="menu-logs"><i class="fa-solid fa-list-check"></i> Commissions Log</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="dashboard-content">
+            <!-- Header narrative -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+                <div>
+                    <h1 class="dashboard-panel-title">Affiliate Performance</h1>
+                    <p class="dashboard-panel-sub text-muted m-0">Live payout ledger synchronized 5 seconds ago.</p>
+                </div>
+                <div class="btn-premium-outline btn-sm" style="pointer-events: none; border-color: var(--accent-color); color: var(--accent-color);">
+                    <i class="fa-solid fa-award"></i> Gold Tier Affiliate
+                </div>
+            </div>
+
+            <!-- Stats grid -->
+            <div class="row g-4 mb-5">
+                <!-- Total Earnings -->
+                <div class="col-xl-3 col-sm-6">
+                    <div class="db-stat-card" id="db-card-earnings">
+                        <div class="db-stat-info">
+                            <h4>Total Commissions</h4>
+                            <h2>$3,420</h2>
+                            <span class="text-success" style="font-size: 13px;"><i class="fa-solid fa-coins"></i> Lifetime payout</span>
+                        </div>
+                        <div class="db-stat-icon">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pending Payout -->
+                <div class="col-xl-3 col-sm-6">
+                    <div class="db-stat-card" id="db-card-pending">
+                        <div class="db-stat-info">
+                            <h4>Pending Payout</h4>
+                            <h2>$780</h2>
+                            <span class="text-info" style="font-size: 13px;"><i class="fa-solid fa-calendar"></i> Disbursed June 10</span>
+                        </div>
+                        <div class="db-stat-icon" style="color: var(--accent-color); background: rgba(0,240,255,0.1);">
+                            <i class="fa-solid fa-receipt"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Referred Clients -->
+                <div class="col-xl-3 col-sm-6">
+                    <div class="db-stat-card" id="db-card-active-ref">
+                        <div class="db-stat-info">
+                            <h4>Active Referrals</h4>
+                            <h2>14 Clients</h2>
+                            <span class="text-success" style="font-size: 13px;"><i class="fa-solid fa-circle-check"></i> 100% active campaigns</span>
+                        </div>
+                        <div class="db-stat-icon">
+                            <i class="fa-solid fa-user-group"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commission rate -->
+                <div class="col-xl-3 col-sm-6">
+                    <div class="db-stat-card" id="db-card-rate">
+                        <div class="db-stat-info">
+                            <h4>Affiliate Yield</h4>
+                            <h2>15% Tier</h2>
+                            <span class="text-secondary" style="font-size: 13px;"><i class="fa-solid fa-arrow-up"></i> +5% next rank boost</span>
+                        </div>
+                        <div class="db-stat-icon" style="color: var(--accent-color); background: rgba(0,240,255,0.1);">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Referral Link Generator & Marketing Resources Vault -->
+            <div class="row g-4 mb-5">
+                <!-- Referral Link generator -->
+                <div class="col-lg-6">
+                    <div class="db-card" id="ref-generator-panel">
+                        <div class="db-card-title">
+                            <h5 class="m-0 text-white">Share Referral Hub Link</h5>
+                        </div>
+                        <p class="text-muted" style="font-size: 14px;">
+                            Distribute this unique tracking URL to startups. You capture 15% monthly recurring commissions, and they receive a 10% signup campaign discount.
+                        </p>
+                        
+                        <!-- Interception copied alert -->
+                        <div class="alert alert-success d-none mb-3" id="link-copied-alert" style="background: rgba(0, 240, 255, 0.1); border-color: var(--accent-color); color: var(--text-white);" role="alert">
+                            <i class="fa-solid fa-circle-check me-2"></i> Referral Link copied to your clipboard!
+                        </div>
+
+                        <div class="referral-box">
+                            <input type="text" class="referral-input" value="https://digitak.agency/ref?id=marcus99" id="referral-link-input" readonly>
+                            <button class="btn-premium btn-sm" id="referral-copy-btn">Copy URL <i class="fa-solid fa-copy"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resources vault -->
+                <div class="col-lg-6">
+                    <div class="db-card" id="ref-vault-panel">
+                        <div class="db-card-title">
+                            <h5 class="m-0 text-white">Marketing resources Vault</h5>
+                        </div>
+                        <p class="text-muted mb-4" style="font-size: 14px;">Deploy these custom guidelines, sales briefs, and copy assets to lock in prospects.</p>
+                        
+                        <div class="row g-3">
+                            <div class="col-sm-6">
+                                <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); height: 100%;">
+                                    <h6 class="text-white mb-2"><i class="fa-solid fa-file-powerpoint text-secondary me-2"></i> Sales Deck Slides</h6>
+                                    <p class="text-muted m-0" style="font-size: 12px; margin-bottom: 12px !important;">Pitch client layouts in minutes.</p>
+                                    <a href="#" class="text-white fw-bold" style="font-size: 12px;">Get PDF <i class="fa-solid fa-download ms-1"></i></a>
+                                </div>
+                            </div>
+                            
+                            <div class="col-sm-6">
+                                <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); height: 100%;">
+                                    <h6 class="text-white mb-2"><i class="fa-solid fa-envelope-open-text text-secondary me-2"></i> Cold Email Script</h6>
+                                    <p class="text-muted m-0" style="font-size: 12px; margin-bottom: 12px !important;">High converting messaging copy.</p>
+                                    <a href="#" class="text-white fw-bold" style="font-size: 12px;">Open Docs <i class="fa-solid fa-eye ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ledger commissions logs -->
+            <div class="row">
+                <div class="col-12">
+                    <div class="db-card" id="ref-logs-panel">
+                        <div class="db-card-title">
+                            <h5 class="m-0 text-white">Commission Log & Client Leads</h5>
+                        </div>
+                        
+                        <div class="custom-table-wrapper">
+                            <table class="custom-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date Referred</th>
+                                        <th>Client Brand</th>
+                                        <th>Active Package</th>
+                                        <th>Total Client Spend</th>
+                                        <th>Your recurring Payout</th>
+                                        <th>Lead Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>June 01, 2026</td>
+                                        <td class="text-white fw-bold">Shopflow Inc.</td>
+                                        <td>Growth Engine ($99)</td>
+                                        <td>$99.00 / mo</td>
+                                        <td>$14.85 / mo</td>
+                                        <td><span class="badge-status active">Paying</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>May 10, 2026</td>
+                                        <td class="text-white fw-bold">Acme Corp Ltd</td>
+                                        <td>Enterprise Scale ($199)</td>
+                                        <td>$199.00 / mo</td>
+                                        <td>$29.85 / mo</td>
+                                        <td><span class="badge-status active">Paying</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>May 02, 2026</td>
+                                        <td class="text-white fw-bold">StripeScale LLC</td>
+                                        <td>Basic Seed ($39)</td>
+                                        <td>$39.00 / mo</td>
+                                        <td>$5.85 / mo</td>
+                                        <td><span class="badge-status active">Paying</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Copy helper and clipboard simulator -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const copyBtn = document.getElementById("referral-copy-btn");
+            const linkInput = document.getElementById("referral-link-input");
+            const alertBox = document.getElementById("link-copied-alert");
+
+            if (copyBtn && linkInput && alertBox) {
+                copyBtn.addEventListener("click", () => {
+                    // Try write to clipboard (Modern API fallback)
+                    navigator.clipboard.writeText(linkInput.value).then(() => {
+                        // Success alert
+                        alertBox.classList.remove("d-none");
+                        copyBtn.innerHTML = 'Copied! <i class="fa-solid fa-circle-check"></i>';
+                        copyBtn.disabled = true;
+
+                        setTimeout(() => {
+                            alertBox.classList.add("d-none");
+                            copyBtn.innerHTML = 'Copy URL <i class="fa-solid fa-copy"></i>';
+                            copyBtn.disabled = false;
+                        }, 3000);
+                    }).catch(err => {
+                        // Manual select highlight fallback
+                        linkInput.select();
+                        document.execCommand("copy");
+                        alertBox.classList.remove("d-none");
+                        copyBtn.innerHTML = 'Copied! <i class="fa-solid fa-circle-check"></i>';
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>

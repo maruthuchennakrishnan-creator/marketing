@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly - Premium Digital Marketing Agency</title>
+    <meta name="description" content="Stackly is a premium, high-converting digital marketing agency theme packed with cutting-edge UI design, custom role-based portals, and advanced micro-animations.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome Icons for Elite UI Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom Design CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Glowing Cosmic Background Blobs -->
+    <div class="glow-blob" style="top: -100px; left: -100px;"></div>
+    <div class="glow-blob glow-blob-cyan" style="top: 600px; right: -100px;"></div>
+
+    <!-- ==========================================================================
+       STICKY GLASSMORPHIC HEADER
+       ========================================================================== -->
+    <header class="header-area">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <!-- Brand Logo -->
+                <a href="index.html" class="brand-logo" id="header-logo">
+                   <img src="stackly.webp" style="width: 100px; height: 55px;" ><span>.</span>
+                </a>
+
+                <!-- Nav links (Desktop) -->
+                <nav class="d-none d-lg-block">
+                    <ul class="nav-links">
+                        <li class="active"><a href="index.html" id="nav-home">Home</a></li>
+                        <li><a href="about.html" id="nav-about">About</a></li>
+                        <li><a href="services.html" id="nav-services">Services</a></li>
+                        <li><a href="portfolio.html" id="nav-portfolio">Portfolio</a></li>
+                        <li><a href="blog.html" id="nav-blog">Blog</a></li>
+                        <li><a href="contact.html" id="nav-contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Action CTAs -->
+                <div class="d-flex align-items-center gap-3">
+                    <a href="login.html" class="btn-premium-outline d-none d-sm-inline-flex" id="nav-portal-login">
+                        <i class="fa-solid fa-right-to-bracket"></i> Portal Login
+                    </a>
+                    <a href="signup.html" class="btn-premium" id="nav-signup">
+                        Get Started <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                    <!-- Mobile Hamburger Toggler -->
+                    <button class="mobile-nav-toggle d-lg-none" id="mobile-toggle-btn" aria-label="Toggle Navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Slide-In Sidebar Drawer -->
+    <div class="mobile-sidebar" id="mobile-sidebar-drawer">
+        <ul class="nav-links">
+            <li class="active"><a href="index.html" id="mob-home">Home</a></li>
+            <li><a href="about.html" id="mob-about">About</a></li>
+            <li><a href="services.html" id="mob-services">Services</a></li>
+            <li><a href="portfolio.html" id="mob-portfolio">Portfolio</a></li>
+            <li><a href="blog.html" id="mob-blog">Blog</a></li>
+            <li><a href="contact.html" id="mob-contact">Contact</a></li>
+        </ul>
+        <div class="d-flex flex-column gap-3 mt-4">
+            <a href="login.html" class="btn-premium-outline text-center" id="mob-portal-login">
+                <i class="fa-solid fa-right-to-bracket"></i> Portal Login
+            </a>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       HERO AREA
+       ========================================================================== -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Hero Left Content -->
+                <div class="col-lg-6 reveal-item reveal-left">
+                    <span class="section-tag">ELITE MARKETING PARTNERS</span>
+                    <h1 class="hero-title" id="hero-heading">
+                        Accelerate Your Brand's <span>Digital Growth</span>
+                    </h1>
+                    <p class="hero-text" id="hero-subtext">
+                        We blend high-performance data analytics with stunning visual designs to create hyper-targeted marketing campaigns that fuel ROI and build market leaders.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="services.html" class="btn-premium" id="hero-cta-explore">
+                            Explore Capabilities <i class="fa-solid fa-chart-line"></i>
+                        </a>
+                        <a href="portfolio.html" class="btn-premium-outline" id="hero-cta-portfolio">
+                            Our Portfolio
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Right Interactive overlapping cards -->
+                <div class="col-lg-6 reveal-item reveal-right">
+                    <div class="hero-image-wrapper mt-5 mt-lg-0">
+                        <div class="hero-main-card">
+                            <h3 class="mb-4 text-white">Campaign Analytics</h3>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span>Organic Traffic</span>
+                                <span class="text-success"><i class="fa-solid fa-arrow-trend-up"></i> +240%</span>
+                            </div>
+                            <div class="progress-bar-custom mb-4">
+                                <div class="progress-fill-custom" style="width: 78%;"></div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span>Conversion Rate</span>
+                                <span class="text-info"><i class="fa-solid fa-chart-pie"></i> 4.8%</span>
+                            </div>
+                            <div class="progress-bar-custom">
+                                <div class="progress-fill-custom" style="width: 62%; background: var(--accent-grad);"></div>
+                            </div>
+                        </div>
+
+                        <!-- Floating animated badges -->
+                        <div class="floating-badge badge-1">
+                            <i class="fa-solid fa-bolt text-warning" style="font-size: 20px;"></i>
+                            <div>
+                                <h6 class="text-white m-0" style="font-size: 13px;">Instant Setup</h6>
+                                <p class="text-muted m-0" style="font-size: 11px;">Within 24 Hours</p>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <i class="fa-solid fa-award text-info" style="font-size: 20px;"></i>
+                            <div>
+                                <h6 class="text-white m-0" style="font-size: 13px;">Elite Agency</h6>
+                                <p class="text-muted m-0" style="font-size: 11px;">Top 1% Global Ranking</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Brand Slider -->
+    <div class="logo-slider">
+        <div class="logo-track">
+            <div class="logo-item">Google Partner</div>
+            <div class="logo-item">Meta Business</div>
+            <div class="logo-item">HubSpot Gold</div>
+            <div class="logo-item">Shopify Experts</div>
+            <div class="logo-item">Salesforce Alliance</div>
+            <!-- Repeat for seamless slider scroll -->
+            <div class="logo-item">Google Partner</div>
+            <div class="logo-item">Meta Business</div>
+            <div class="logo-item">HubSpot Gold</div>
+            <div class="logo-item">Shopify Experts</div>
+            <div class="logo-item">Salesforce Alliance</div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       AGENCY STATISTICS
+       ========================================================================== */ -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6 reveal-item reveal-scale">
+                    <div class="stat-card" id="stat-1">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-title">Years Experience</div>
+                        <p class="text-muted m-0" style="font-size: 14px;">Leading digital execution campaigns since 2016.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal-item reveal-scale" style="animation-delay: 0.1s;">
+                    <div class="stat-card" id="stat-2">
+                        <div class="stat-number">240+</div>
+                        <div class="stat-title">Completed Projects</div>
+                        <p class="text-muted m-0" style="font-size: 14px;">Across e-commerce, SaaS, and B2B sectors.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal-item reveal-scale" style="animation-delay: 0.2s;">
+                    <div class="stat-card" id="stat-3">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-title">Client Satisfaction</div>
+                        <p class="text-muted m-0" style="font-size: 14px;">Consistently rated five stars by agency partners.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal-item reveal-scale" style="animation-delay: 0.3s;">
+                    <div class="stat-card" id="stat-4">
+                        <div class="stat-number">4.8x</div>
+                        <div class="stat-title">Average Campaign ROI</div>
+                        <p class="text-muted m-0" style="font-size: 14px;">Unlocking serious growth with precise scaling.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       SERVICES SUMMARY
+       ========================================================================== -->
+    <section class="py-5 my-5">
+        <div class="container">
+            <div class="text-center reveal-item">
+                <span class="section-tag">WHAT WE EXCEL AT</span>
+                <h2 class="section-title">Fueling Brands With <span>Next-Gen Systems</span></h2>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-lg-4 col-md-6 reveal-item reveal-left">
+                    <div class="service-card" id="service-card-seo">
+                        <div class="service-image-wrapper">
+                            <img src="assets/images/seo.webp" alt="Search Engine Optimization" class="service-card-img">
+                        </div>
+                        <h3>Search Engine Optimization</h3>
+                        <p class="text-muted mb-4">
+                            Skyrocket organic discovery using data-driven keyword maps, high-performance structural tuning, and authoritative link networks.
+                        </p>
+                        <a href="services.html" class="text-white fw-bold">Read Detail <i class="fa-solid fa-arrow-right ms-1 text-secondary"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-lg-4 col-md-6 reveal-item reveal-scale">
+                    <div class="service-card" id="service-card-ppc">
+                        <div class="service-image-wrapper">
+                            <img src="assets/images/ppc.webp" alt="Paid Ad Campaigns" class="service-card-img">
+                        </div>
+                        <h3>Paid Ad Campaigns</h3>
+                        <p class="text-muted mb-4">
+                            Deploy highly profitable PPC algorithms across Google Search, Meta, and LinkedIn networks designed to acquire ready-to-buy clients.
+                        </p>
+                        <a href="services.html" class="text-white fw-bold">Read Detail <i class="fa-solid fa-arrow-right ms-1 text-secondary"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-lg-4 col-md-6 reveal-item reveal-right">
+                    <div class="service-card" id="service-card-social">
+                        <div class="service-image-wrapper">
+                            <img src="assets/images/social.webp" alt="Social Brand Scaling" class="service-card-img">
+                        </div>
+                        <h3>Social Brand Scaling</h3>
+                        <p class="text-muted mb-4">
+                            Create visual gravity and viral authority around your business through elite narrative blueprints and premium content design.
+                        </p>
+                        <a href="services.html" class="text-white fw-bold">Read Detail <i class="fa-solid fa-arrow-right ms-1 text-secondary"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       WORK SHOWCASE (Filterable Portfolio Overview)
+       ========================================================================== -->
+    <section class="py-5 my-5">
+        <div class="container">
+            <div class="text-center reveal-item">
+                <span class="section-tag">CASE STUDIES</span>
+                <h2 class="section-title">Explore Our <span>Latest Victories</span></h2>
+                
+                <!-- Category Buttons -->
+                <div class="portfolio-filters" id="portfolio-filters-container">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="seo">SEO</button>
+                    <button class="filter-btn" data-filter="ppc">Paid Ads</button>
+                    <button class="filter-btn" data-filter="creative">Social Media</button>
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- Project 1 -->
+                <div class="col-lg-4 col-md-6 portfolio-item reveal-item reveal-left" data-category="seo">
+                    <div class="portfolio-card" id="portfolio-card-seo-case">
+                        <div class="portfolio-img">
+                            <img src="assets/images/case-seo.webp" alt="SaaS Scale Project" class="portfolio-card-img-file">
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">SEO Strategy</span>
+                            <h4 class="portfolio-title">SaaS Scale Project</h4>
+                            <div class="portfolio-metric">
+                                <i class="fa-solid fa-arrow-trend-up"></i> +312% Organic Inflow
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-lg-4 col-md-6 portfolio-item reveal-item reveal-scale" data-category="ppc">
+                    <div class="portfolio-card" id="portfolio-card-ppc-case">
+                        <div class="portfolio-img">
+                            <img src="assets/images/case-ppc.webp" alt="E-Commerce Hypergrowth" class="portfolio-card-img-file">
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Paid Campaigns</span>
+                            <h4 class="portfolio-title">E-Commerce Hypergrowth</h4>
+                            <div class="portfolio-metric" style="color: var(--secondary-color);">
+                                <i class="fa-solid fa-coins"></i> 5.2x Ads Yield (ROAS)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-lg-4 col-md-6 portfolio-item reveal-item reveal-right" data-category="creative">
+                    <div class="portfolio-card" id="portfolio-card-social-case">
+                        <div class="portfolio-img">
+                            <img src="assets/images/case-social.webp" alt="FinTech Brand Relaunch" class="portfolio-card-img-file">
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Social Media</span>
+                            <h4 class="portfolio-title">FinTech Brand Relaunch</h4>
+                            <div class="portfolio-metric" style="color: var(--accent-color);">
+                                <i class="fa-solid fa-users"></i> +1.2M Active Impressions
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       TESTIMONIAL CAROUSEL
+       ========================================================================== -->
+    <section class="py-5 my-5">
+        <div class="container">
+            <div class="text-center reveal-item">
+                <span class="section-tag">TESTIMONIALS</span>
+                <h2 class="section-title">Loved by <span>Industry Leaders</span></h2>
+            </div>
+
+            <div class="testimonial-carousel reveal-item reveal-scale" id="testimonial-slider-container">
+                <div class="testimonial-track">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-box">
+                            <span class="testimonial-quote-icon">“</span>
+                            <p class="testimonial-text">
+                                Digitak transformed our digital identity. Within just 4 months of launching our search optimization plan, organic leads increased by 3.5x, completely reducing our customer acquisition dependency.
+                            </p>
+                            <div class="testimonial-avatar">JD</div>
+                            <h5 class="testimonial-author">Jane Doe</h5>
+                            <p class="testimonial-designation">CMO at Vercel Group</p>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-box">
+                            <span class="testimonial-quote-icon">“</span>
+                            <p class="testimonial-text">
+                                Their paid ad execution is flawless. They created highly focused sales funnels that converted instantly, bringing a massive return on meta spend. Absolutely recommend them to anyone scaling.
+                            </p>
+                            <div class="testimonial-avatar">MK</div>
+                            <h5 class="testimonial-author">Marcus Kroll</h5>
+                            <p class="testimonial-designation">CEO of Shopflow Inc.</p>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-box">
+                            <span class="testimonial-quote-icon">“</span>
+                            <p class="testimonial-text">
+                                Responsive design, extreme dedication, and structural analytics that help us plan budget. A premium partnership that is worth every penny of investment.
+                            </p>
+                            <div class="testimonial-avatar">AL</div>
+                            <h5 class="testimonial-author">Amanda Lang</h5>
+                            <p class="testimonial-designation">Growth Director at FinLeap</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Indicator dots -->
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CONVERSION CTA
+       ========================================================================== -->
+    <section class="py-5 my-5">
+        <div class="container reveal-item reveal-scale">
+            <div class="p-5 rounded-5 text-center position-relative overflow-hidden" style="background: var(--bg-card); border: 1px solid var(--border-color); box-shadow: var(--shadow-glow);">
+                <div class="glow-blob glow-blob-cyan" style="top: -100px; left: 30%;"></div>
+                
+                <span class="section-tag">LEAP AHEAD</span>
+                <h2 class="mb-4">Ready to Unlock High-Octane <span>Brand Expansion?</span></h2>
+                <p class="text-muted mx-auto mb-5" style="max-width: 600px;">
+                    Stop wasting resources on random ad sets. Connect with our growth team to outline a custom, highly analytic roadmap that guarantees traffic and revenue.
+                </p>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <a href="contact.html" class="btn-premium" id="cta-contact-btn">
+                        Book Growth Audit <i class="fa-solid fa-calendar-check"></i>
+                    </a>
+                    <a href="services.html" class="btn-premium-outline" id="cta-plans-btn">
+                        View Premium Pricing
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CLEAR PREMIUM FOOTER
+       ========================================================================== -->
+    <footer class="footer-area">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Footer Column 1: Info -->
+                <div class="col-lg-4 col-md-6 footer-about" id="footer-widget-info">
+                    <a href="index.html" class="brand-logo mb-3 d-inline-block">  <img src="stackly.webp" style="width: 100px; height: 55px;" ><span>.</span></a>
+                    <p class="text-muted">
+                        An elite digital marketing agency designing high-yielding sales engines, search funnels, and viral brand models for global clients.
+                    </p>
+                    <ul class="social-links" id="footer-social-panel">
+                        <li><a href="404.html" aria-label="Follow us on Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="404.html" aria-label="Connect with us on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="404.html" aria-label="Like us on Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="404.html" aria-label="Follow us on Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 2: Quick Links -->
+                <div class="col-lg-2 col-md-6 footer-widget" id="footer-widget-links">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Agency</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Our Insights</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 3: Contact Info -->
+                <div class="col-lg-3 col-md-6 footer-widget" id="footer-widget-contact">
+                    <h3>Get In Touch</h3>
+                    <ul class="footer-links text-muted" style="list-style: none; padding: 0;">
+                        <li class="mb-3">
+                            <i class="fa-solid fa-location-dot me-2 text-secondary"></i> 
+                            100 Elite Plaza, Suite 400,<br>New York, NY 10001
+                        </li>
+                        <li class="mb-3">
+                            <i class="fa-solid fa-phone me-2 text-secondary"></i>
+                            +1 (800) 555-0199
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope me-2 text-secondary"></i>
+                            growth@digitak-marketing.com
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 4: Newsletter -->
+                <div class="col-lg-3 col-md-6 footer-widget" id="footer-widget-news">
+                    <h3>Insights Newsletter</h3>
+                    <p class="text-muted mb-4">Receive monthly high-performance strategies direct to your inbox.</p>
+                    <form action="#" class="position-relative" id="footer-newsletter-form">
+                        <input type="email" placeholder="Your work email..." class="form-input-custom pe-5" required>
+                        <button type="submit" class="position-absolute end-0 top-50 translate-middle-y border-0 bg-transparent text-secondary pe-3" aria-label="Subscribe">
+                            <i class="fa-solid fa-paper-plane" style="font-size: 18px;"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom copyright -->
+            <div class="footer-bottom text-center text-muted" id="footer-copyright-bar">
+                <p class="m-0">&copy; 2026 Stackly Marketing Agency. Built with premium responsive designs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JavaScript Bundle via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom interactive JavaScript execution -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

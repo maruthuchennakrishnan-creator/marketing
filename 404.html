@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Page Not Found</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <style>
+        .error-404 {
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--text-white);
+            animation: fadeInUp 0.9s ease-out forwards;
+        }
+
+        .error-404 h1 {
+            font-size: 72px;
+            margin-bottom: 20px;
+            animation: pulseGlow 2.5s ease-in-out infinite;
+        }
+
+        .error-404 .lead {
+            opacity: 0;
+            animation: fadeIn 1.2s ease-out forwards 0.3s;
+        }
+
+        .error-404 .btn-premium,
+        .error-404 .btn-premium-outline {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s ease-out forwards 0.5s;
+        }
+
+        .error-404 .btn-premium-outline {
+            animation-delay: 0.6s;
+        }
+
+        .error-buttons {
+            display: inline-flex;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { text-shadow: 0 0 30px rgba(255,255,255,0.12); transform: scale(1); }
+            50% { text-shadow: 0 0 40px rgba(255,255,255,0.22); transform: scale(1.02); }
+        }
+
+        .bg-dark {
+            position: relative;
+            min-height: 100vh;
+            padding: 180px 0 120px;
+            background: url('assets/images/maruthu.webp') center center / cover fixed no-repeat;
+        }
+    </style>
+</head>
+<body class="bg-dark">
+
+     <!-- Glowing Background Blobs -->
+     <div class="glow-blob" style="top: 20%; left: 15%;"></div>
+     <div class="glow-blob glow-blob-cyan" style="bottom: 20%; right: 15%;"></div>
+    <main class="error-404">
+        <div class="container">
+            <h1 style="font-size:72px;">404</h1>
+            <p class="lead">Sorry, the page you are looking for cannot be found.</p>
+            <p class="error-buttons">
+                <a href="index.html" class="btn-premium">Return Home</a>
+                <a href="#" onclick="history.back();return false;" class="btn-premium-outline">Go Back</a>
+            </p>
+        </div>
+    </main>
+</body>
+</html>

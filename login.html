@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Access - Login to Stackly</title>
+    <meta name="description" content="Access your custom analytics dashboard, referral commission portals, or global admin dashboards.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom Style CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Glowing Background Blobs -->
+    <div class="glow-blob" style="top: 10%; left: 10%;"></div>
+    <div class="glow-blob glow-blob-cyan" style="bottom: 10%; right: 10%;"></div>
+
+    <!-- Sticky glassmorphic header (simple minimal style for portal pages) -->
+    <header class="header-area sticky">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <a href="index.html" class="brand-logo" id="header-logo">
+                      <img src="stackly.webp" style="width: 100px; height: 55px;" ><span>.</span>
+                </a>
+                <a href="index.html" class="btn-premium-outline btn-sm" id="portal-back-home">
+                    <i class="fa-solid fa-arrow-left"></i> Back to Site
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       LOGIN CARD
+       ========================================================================== -->
+    <div class="portal-wrapper">
+        <div class="portal-card reveal-item reveal-scale reveal-active">
+            <h2 class="portal-title">Access Growth Portals</h2>
+            <p class="portal-subtitle text-muted">Select your system role to unlock matching layouts.</p>
+
+            <!-- Error Banner (Hidden initially) -->
+            <div class="alert alert-danger d-none mb-3" id="login-error-alert" style="background: rgba(255, 94, 20, 0.1); border-color: var(--secondary-color); color: var(--text-white);" role="alert">
+                <i class="fa-solid fa-triangle-exclamation me-2"></i> Please select a system role to sign in.
+            </div>
+
+            <!-- Role Selector Card Grid -->
+            <div class="role-cards-grid" id="role-selectors-container">
+                <!-- Client Card -->
+                <div class="role-card-select active" data-role="client" id="role-btn-client">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <span>Client</span>
+                </div>
+                <!-- Agency Card -->
+                <div class="role-card-select" data-role="agency" id="role-btn-agency">
+                    <i class="fa-solid fa-handshake"></i>
+                    <span>Partner</span>
+                </div>
+                <!-- Admin Card -->
+                <div class="role-card-select" data-role="admin" id="role-btn-admin">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <span>Admin</span>
+                </div>
+            </div>
+
+            <form action="#" id="login-form-submit">
+                <!-- Hidden role storage -->
+                <input type="hidden" name="user-role" id="selected-role-input" value="client">
+
+                <!-- Email field -->
+                <div class="form-group-custom">
+                    <input type="email" placeholder=" " class="form-input-custom" required id="login-email" value="client@digitak.com">
+                    <label class="form-label-custom">Work Email</label>
+                </div>
+
+                <!-- Password field -->
+                <div class="form-group-custom">
+                    <input type="password" placeholder=" " class="form-input-custom" required id="login-password" value="password">
+                    <label class="form-label-custom">Password</label>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center mb-4" style="font-size: 14px;">
+                    <div class="form-check">
+                        <input class="form-check-input bg-transparent border-secondary" type="checkbox" id="remember-me-chk">
+                        <label class="form-check-label text-muted" for="remember-me-chk">Remember session</label>
+                    </div>
+                    <a href="404.html" class="text-secondary fw-semibold">Forgot Key?</a>
+                </div>
+
+                <button type="submit" class="btn-premium w-100 justify-content-center" id="login-submit-btn">
+                    Authenticate Account <i class="fa-solid fa-right-to-bracket"></i>
+                </button>
+            </form>
+
+            <p class="text-center text-muted mt-4 mb-0" style="font-size: 14px;">
+                Need agency credentials? <a href="signup.html" class="text-white fw-bold">Create Account</a>
+            </p>
+
+            <!-- Test Help Widget -->
+            <div class="mt-4 p-3 rounded-3" style="background: rgba(255,255,255,0.02); border: 1px dashed var(--border-color); font-size: 12px;">
+                <p class="text-white fw-bold mb-2"><i class="fa-solid fa-circle-info text-secondary me-1"></i> Testing Credentials Provided:</p>
+                <ul class="m-0 ps-3 text-muted">
+                    <li><strong>Client</strong>: Use default values & select "Client" to see live Chart dashboards</li>
+                    <li><strong>Partner</strong>: Use default values & select "Partner" to see referral links</li>
+                    <li><strong>Admin</strong>: Use default values & select "Admin" to view server health & user logs</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Interaction script -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const cards = document.querySelectorAll(".role-card-select");
+            const roleInput = document.getElementById("selected-role-input");
+            const loginForm = document.getElementById("login-form-submit");
+            const errorAlert = document.getElementById("login-error-alert");
+            const emailInput = document.getElementById("login-email");
+
+            // Define custom test email presets based on role clicked for standard UX
+            const presets = {
+                client: "client@digitak.com",
+                agency: "partner@digitak.com",
+                admin: "admin@digitak.com"
+            };
+
+            cards.forEach(card => {
+                card.addEventListener("click", () => {
+                    // Update Active Card visual styles
+                    cards.forEach(c => c.classList.remove("active"));
+                    card.classList.add("active");
+
+                    // Set hidden input value
+                    const role = card.getAttribute("data-role");
+                    roleInput.value = role;
+
+                    // Automatically update preset email to match role for high-fidelity mock UX
+                    if (presets[role]) {
+                        emailInput.value = presets[role];
+                    }
+                    
+                    if (errorAlert) errorAlert.classList.add("d-none");
+                });
+            });
+
+            // Intercept form submission and redirect dynamically
+            if (loginForm) {
+                loginForm.addEventListener("submit", (e) => {
+                    e.preventDefault();
+                    
+                    const role = roleInput.value;
+                    if (!role) {
+                        if (errorAlert) errorAlert.classList.remove("d-none");
+                        return;
+                    }
+
+                    // Button visual processing state
+                    const btn = document.getElementById("login-submit-btn");
+                    btn.disabled = true;
+                    btn.innerHTML = 'Securing Connection <i class="fa-solid fa-spinner fa-spin"></i>';
+
+                    // Dynamic redirect routing
+                    setTimeout(() => {
+                        if (role === "client") {
+                            window.location.href = "dashboard-client.html";
+                        } else if (role === "agency") {
+                            window.location.href = "dashboard-agency.html";
+                        } else if (role === "admin") {
+                            window.location.href = "dashboard-admin.html";
+                        }
+                    }, 1200);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
